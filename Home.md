@@ -1,9 +1,4 @@
-Welcome to the LetMeetHappen wiki!
 
-# ACTION Items
-
-* Create new tab for Unsent/Draft Invites
-* Fetch data from database
 
 # DEMO Info
 
@@ -13,9 +8,9 @@ We need 3 running apps
 1 physical device (H pizarro.concham)
 
 Steps:
-# A Create Invite, minimum 1 yes
+#  Create Invite, 
 1  L creates a group, include M and H
-2. send an invite to both of them
+2. L Creates an invite minimum 1 yes to both of them
 3. pending should update with the new event
 
 # Receive Invite
