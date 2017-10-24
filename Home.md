@@ -38,8 +38,8 @@ H getting notification of "Deadline to RSVP is today".
 2. L opens the app and sees the event moved to Upcoming
 
 ------------- different scenario ----------------
-###  Steps to not enough responders 
-do all A,B steps above 
+##  Steps to canceled event
+*Do all A,B steps above 
 1. M will click on the invite, respond No, event is deleted or moved to Canceled/Past
 2. H will click on the invite, respond No  event is deleted 
 
