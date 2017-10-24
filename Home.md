@@ -14,9 +14,10 @@ H: pizarro.concham)
 ## Steps:
 ### Start demo with RSVP deadline
 H getting notification of "Deadline to RSVP is today". 
-Click on the notification, app opens with Pending tab with only 1 event
-Click event, respond yes
-Event goes to Upcoming tab
+1. Click on the notification, 
+2. Pending shows only 1 event
+3. Click event, respond yes
+4. Event goes to Upcoming tab
 
 ###  Create New Invite, 
 1  L creates a group, include M and H
