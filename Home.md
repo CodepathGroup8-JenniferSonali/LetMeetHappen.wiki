@@ -2,7 +2,8 @@
 
 # DEMO Info
 
-What problem are we solving ?
+## What problem are we solving ?
+
 Our app makes it easy to create events for user's social circle. 
 You can think of it as Evite but for simple events like having lunch together , doing shopping , having a sleepover , scheduling a skype call with family /friends . User's can create groups with different member like school friends , office colleagues , only girlfriends etc Then any member can create a event for any group and invite them to it. The app will take care of sending notifications , reminders, updating event status and informing member if the event is confirmed / cancelled. 
 
