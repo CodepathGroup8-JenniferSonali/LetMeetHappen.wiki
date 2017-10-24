@@ -11,7 +11,7 @@ M: bluedolphinz
 1 physical device 
 H: pizarro.concham)
 
-##Steps:
+## Steps:
 ### Start demo with RSVP deadline
 H getting notification of "Deadline to RSVP is today". 
 Click on the notification, app opens with Pending tab with only 1 event
