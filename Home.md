@@ -20,7 +20,7 @@ H getting notification of "Deadline to RSVP is today".
 4. Event goes to Upcoming tab
 
 ###  Create New Invite, 
-1  L creates a group, include M and H
+1.  L creates a group, include M and H
 2. L Creates an invite minimum 1 yes to both of them
 3. Pending tab should update with the new event
 
