@@ -4,8 +4,15 @@
 
 ## What problem are we solving ?
 
-Our app makes it easy to create events for user's social circle. 
-You can think of it as Evite but for simple events like having lunch together , doing shopping , having a sleepover , scheduling a skype call with family /friends . User's can create groups with different member like school friends , office colleagues , only girlfriends etc Then any member can create a event for any group and invite them to it. The app will take care of sending notifications , reminders, updating event status and informing member if the event is confirmed / cancelled. 
+Our app makes it easy to create events for user's social circles. 
+You can think of it as Evite but for simple events like having lunch together, doing shopping, having a sleepover, scheduling a skype call with family/friends. User's can create groups with different member like school friends, office colleagues , only girlfriends etc. Once a member is part of a group, they can reuse the group to create their own events in the future. The app will take care of sending notifications , reminders, updating event status and informing member if the event is confirmed / cancelled. Much more convenient than trying to coordinate over text, chat or phone calls.
+
+Notable features:
+Comparing to google calendar
+1. Ability to drop a pin v/s search with an address (e.g. for hiking trails etc)
+2. Creating a persistent group that you can re-use.
+3. Ability of group members to use that shared group to create invites.
+4. Capability to integrate with multiple social media platforms and retrieve friends.
 
 
 
