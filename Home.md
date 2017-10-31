@@ -16,15 +16,15 @@ Comparing to google calendar
 
 
 ## What features are we using
-Google /Firebase auth
-Firebase database 
-Background service / Broadcast receiver / push notifications
-Glide 
-Butterknife
-Retrolambda
-Google contacts
-Google Places API 
-Activity Transitions.
+- Google /Firebase auth
+- Firebase database 
+- Background service / Broadcast receiver / push notifications /alarm scheduler
+- Glide 
+- Butterknife
+- Retrolambda
+- Google contacts
+- Google Places API 
+- Activity Transitions.
 
  
 
