@@ -2,7 +2,8 @@
 
 # DEMO Info
 
-## App Description : Our app makes it easy to coordinate events for user's social circles. You can think of it as Evite but for simple events like having lunch together, doing shopping, having a sleepover. User's can categorize their contacts into shared groups like university friends, hiking buddies,  foodies, movie enthusiasts etc. Once a member is part of a group, they can reuse the group to create their own events in the future. The app will take care of sending event invite,  updating attending members,  updating event status when deadline to accept approaches. Much more convenient than trying to coordinate over text, email, group chat or phone calls.
+## App Description : 
+Our app makes it easy to coordinate events for user's social circles. You can think of it as Evite but for simple events like having lunch together, doing shopping, having a sleepover. User's can categorize their contacts into shared groups like university friends, hiking buddies,  foodies, movie enthusiasts etc. Once a member is part of a group, they can reuse the group to create their own events in the future. The app will take care of sending event invite,  updating attending members,  updating event status when deadline to accept approaches. Much more convenient than trying to coordinate over text, email, group chat or phone calls.
 
 
 ## What problem are we solving ?
