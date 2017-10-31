@@ -2,9 +2,17 @@
 
 # DEMO Info
 
-## What problem are we solving ?
+## App Description : Our app makes it easy to coordinate events for user's social circles. You can think of it as Evite but for simple events like having lunch together, doing shopping, having a sleepover. User's can categorize their contacts into shared groups like university friends, hiking buddies,  foodies, movie enthusiasts etc. Once a member is part of a group, they can reuse the group to create their own events in the future. The app will take care of sending event invite,  updating attending members,  updating event status when deadline to accept approaches. Much more convenient than trying to coordinate over text, email, group chat or phone calls.
 
-Our app makes it easy to coordinate events for user's social circles. You can think of it as Evite but for simple events like having lunch together, doing shopping, having a sleepover. User's can categorize their contacts into shared groups like university friends, hiking buddies,  foodies, movie enthusiasts etc. Once a member is part of a group, they can reuse the group to create their own events in the future. The app will take care of sending event invite,  updating attending members,  updating event status when deadline to accept approach. Much more convenient than trying to coordinate over text, email, group chat or phone calls.
+
+## What problem are we solving ?
+Hi everyone i am Sonali and she is Jennifer. We are the 'Social Gals' team. Our app 'Let Meet Happen' makes it easy to coordinate events for user's social circle. For example...let's say i want to host a dinner party for friends. I would invite them by either calling them, emailing them or creating a group chat. But the problem with all these invites is that responses can get lost and by the day of the event its not clear who will be attending. 
+
+That's where our app comes in. Our App users can create groups of friends like work colleagues, hiking buddies, foodies etc. Then they can create events specific to these groups. After that our app will take care of sending event invite,  updating attending members,  updating event status based on member response or deadline to accept approaches.
+
+
+
+
 
 Notable features:
 Comparing to google calendar
