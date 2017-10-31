@@ -15,6 +15,20 @@ Comparing to google calendar
 4. Capability to integrate with multiple social media platforms and retrieve friends.
 
 
+## What features are we using
+Google /Firebase auth
+Firebase database 
+Background service / Broadcast receiver / push notifications
+Glide 
+Butterknife
+Retrolambda
+Google contacts
+Google Places API 
+Activity Transitions.
+
+ 
+
+
 
 We need 3 running apps
 
